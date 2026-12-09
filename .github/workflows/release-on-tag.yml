@@ -64,7 +64,7 @@ jobs:
           echo "asset=$ASSET" >> "$GITHUB_OUTPUT"
 
       - name: Run RHFest validation
-        uses: RotorHazard/rhfest-action@v3.2.3
+        uses: RotorHazard/rhfest-action@v4.0.0
 
       - name: Validate manifest JSON
         run: |
